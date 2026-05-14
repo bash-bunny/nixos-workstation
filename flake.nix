@@ -30,20 +30,6 @@
           ./configuration.nix
         ];
       };
-
-      nixosConfigurations.investigator-2 = nixpkgs.lib.nixosSystem {
-        inherit system;
-        modules = [
-          {
-            nixpkgs.config.allowUnfreePredicate = pkg:
-              builtins.elem (nixpkgs.lib.getName pkg) [
-                "volatility3"
-              ];
-          }
-          ./configuration.nix
-        ];
-      };
-
       packages.${system}.default = 
         self.nixosConfigurations.investigator.config.system.build.vm;
     };
