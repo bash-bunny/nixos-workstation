@@ -2,7 +2,7 @@
 
 Complete workstation for doing OSINT and Forensic investigations, all managed by `nix` and the configuration files.
 
-**9 archives. 510 lines.**
+**9 files. 510 lines.**
 
 - `flake.nix` + `flake.lock` - definition of the system and versioning
 - `configuration.nix` - base configuration of the system
